@@ -1,0 +1,27 @@
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+.gradle
+/gradle/
+
+
+### IntelliJ IDEA ###
+*.idea
+*.iws
+*.iml
+*.ipr
+out/
+settings.gradle
+gradlew.bat
+\gradlew
+gradlew
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+
+### Mac OS ###
+.DS_Store
+
+*.log
+*.png
